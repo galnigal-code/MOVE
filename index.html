@@ -88,7 +88,7 @@ footer{color:var(--mute);font-size:14px;text-align:center;padding:24px 16px calc
       <div class="sub">תנ"ך הסדרה: גיבורי־העל על הגג</div>
       <p>סדרת סרטוני AI אנכיים. חבורת גיבורי־על עם כוחות מגוחכים לגמרי, שמצולמת כמו שובר קופות. כל מה שצריך כדי לייצר פרק חדש או להכניס דמות חדשה: הסגנון, מבנה הפרקים וכרטיס לכל דמות.</p>
       <ul class="facts">
-        <li>9:16 אנכי</li><li>שקיעה על גג</li><li>3 גיבורים פעילים</li><li>2 מצטרפים בקרוב</li>
+        <li>9:16 אנכי</li><li>שקיעה על גג</li><li>3 גיבורים פעילים</li><li>3 מצטרפים בקרוב</li>
       </ul>
     </div>
     <figure><img src="img/team.jpg" alt="Neon Mind, Sushi Shadow ו־Captain Macho עומדים על גג מעל עיר עתידנית בשקיעה"></figure>
@@ -199,7 +199,12 @@ const chars=[
   look:"שיער שחור מתולתל ומשקפי שמש. חליפה שחורה עם פסי זהב, גלימת זהב ומגפיים שחורים.",
   power:"עוד לא נקבע. כנראה שכנוע, משא ומתן וסגירת עסקאות. ויזואלית: בועות דיבור זוהרות, מגילה ולחיצת ידיים זהובה.",
   vibe:"רגוע ובטוח בעצמו, עוצר כל עימות במילה.",
-  sig:"יד מורמת: \"עצור, בוא נדבר\"."}
+  sig:"יד מורמת: \"עצור, בוא נדבר\"."},
+ {en:"The Processor",he:"המעבד",img:"processor",c:"#39ff7a",soon:1,
+  look:"קירח, זקן קצר כהה עם אפור, משקפיים דקים. חליפה אפורה-כהה עם קווי מעגל חשמלי בירוק טרמינל, גלימה כמו מסך CRT עם קוד רץ, חגורת דיסקטים.",
+  power:"הופך כאוס לתהליך: הקרב קופא לתרשים זרימה, וכל נבל מקבל טיקט ונתקע בתור. נשק: דיסקטים, כבלים, מסך CRT. מכה אולטימטיבית: מסך כחול.",
+  vibe:"איש מחשבים מהסוג הישן, בלי AI. מכור לתהליכים, אבל לא מסוגל להתחייב: לפני כל מכה הוא לוחץ \"ביטול\".",
+  sig:"ריקוד בחולצה לבנה פתוחה, עם שעון חול מסתובב מעל הראש."}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 document.getElementById("chars").innerHTML=chars.map(c=>`
@@ -216,9 +221,9 @@ document.getElementById("chars").innerHTML=chars.map(c=>`
    </dl>
   </div>
  </article>`).join("");
-const pal=[["#1a1a1a","שחור","Sushi Shadow"],["#ff4b3a","אדום","Captain Macho"],["#5fd8ff","תכלת ניאון","Neon Mind"],["linear-gradient(90deg,#ff4b4b,#ffb23e,#ffe14b,#4be37a,#4bb8ff,#9b6bff)","קשת","איש האנרגיות והתדרים"],["#f2c14e","זהב","The Negotiator"]];
+const pal=[["#1a1a1a","שחור","Sushi Shadow"],["#ff4b3a","אדום","Captain Macho"],["#5fd8ff","תכלת ניאון","Neon Mind"],["linear-gradient(90deg,#ff4b4b,#ffb23e,#ffe14b,#4be37a,#4bb8ff,#9b6bff)","קשת","איש האנרגיות והתדרים"],["#f2c14e","זהב","The Negotiator"],["#39ff7a","ירוק טרמינל","The Processor"]];
 document.getElementById("pal").innerHTML=pal.map(p=>`<div><span style="--c:${p[0]};${p[0]==="#1a1a1a"?"color:#fff;border:1px solid #555":""}">${p[1]}</span><b>${p[2]}</b></div>`).join("")+
- `<div class="free"><span>פנוי</span><b>ירוק, כתום, ורוד, סגול, כסף ולבן: לדמות הבאה</b></div>`;
+ `<div class="free"><span>פנוי</span><b>כתום, ורוד, סגול, כסף ולבן: לדמות הבאה</b></div>`;
 }
 </script>
 </body>
