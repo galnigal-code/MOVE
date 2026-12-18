@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MOVE</title>
+<meta name="claude:search" content="The series bible for a vertical AI-video superhero comedy series: the look, the episode structures and a card for every character, with photos. Hebrew, right-to-left, on a dark sunset-rooftop palette. Also a style guide, character sheet or production bible for short-form video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#120c16;--band:#1c1220;--card:#24182a;--ink:#f6eee8;--mute:#c2b1b6;--sun:#ffb23e;--hot:#ff5b3a;--cyan:#5fd8ff;--line:#3a2a3e}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Rubik,system-ui,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0}
+h2{font-size:clamp(26px,4vw,40px);font-weight:900;margin-bottom:18px}
+h3{font-size:20px;font-weight:700}
+p,li{max-width:68ch}
+.en{font-family:Rubik,sans-serif;direction:ltr;unicode-bidi:isolate}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#3a1630,#120c16);padding-top:max(24px,env(safe-area-inset-top,0px))}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(56px,11vw,120px);font-weight:900;color:var(--sun);letter-spacing:-.02em}
+.hero .sub{font-size:clamp(20px,2.6vw,28px);font-weight:700;margin:10px 0 14px}
+.hero p{color:var(--mute);font-size:17px}
+.hero figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 20px 60px #000a;max-height:78vh}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.facts li{background:#ffffff14;border:1px solid #ffffff22;border-radius:999px;padding:4px 14px;font-size:14px}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.hero figure{order:-1;max-height:60vh}}
+
+nav.scroll{position:sticky;top:0;z-index:5;background:#120c16ee;backdrop-filter:blur(6px);border-block:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+nav a:hover,nav a:focus-visible{border-color:var(--sun);color:var(--sun);outline:none}
+
+/* look */
+.look{background:var(--band)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.tile{background:var(--card);border-radius:14px;padding:18px}
+.tile b{display:block;color:var(--sun);font-size:15px;margin-bottom:4px}
+.tile p{margin:0;color:var(--ink)}
+
+/* formats */
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.fmt article{background:var(--card);border-radius:16px;padding:20px}
+.fmt .len{color:var(--sun);font-weight:700;font-size:14px;margin:4px 0 12px}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:var(--hot);color:#fff;font-weight:700;font-size:14px;display:grid;place-items:center}
+
+/* characters */
+.cast{background:var(--band)}
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.ch{background:var(--card);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:150px minmax(0,1fr);border-top:4px solid var(--c)}
+.ch img{width:150px;height:100%;min-height:220px;object-fit:cover}
+.ch div{padding:16px}
+.ch h3{color:var(--c);font-size:24px}
+.ch .he{color:var(--mute);font-size:15px;margin:2px 0 10px}
+.ch dl{margin:0;display:grid;gap:6px}
+.ch dt{font-weight:700;font-size:13px;color:var(--mute)}
+.ch dd{margin:0 0 4px;font-size:15px}
+.soon{font-size:13px;font-weight:700;background:var(--c);color:#120c16;border-radius:6px;padding:1px 8px;margin-inline-start:6px;vertical-align:middle}
+@media(max-width:420px){.ch{grid-template-columns:1fr}.ch img{width:100%;height:260px}}
+
+/* palette */
+.pal{display:flex;flex-direction:column;gap:8px}
+.pal div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:center}
+.pal span{height:34px;border-radius:8px;background:var(--c);display:flex;align-items:center;padding-inline:12px;font-weight:700;color:#120c16}
+.pal .free span{background:repeating-linear-gradient(45deg,#ffffff14 0 8px,transparent 8px 16px);border:1px dashed var(--mute);color:var(--ink)}
+
+.new{background:linear-gradient(180deg,#120c16,#3a1630)}
+.new ul{padding-inline-start:20px}
+.new li{margin:6px 0}
+footer{color:var(--mute);font-size:14px;text-align:center;padding:24px 16px calc(24px + env(safe-area-inset-bottom,0px))}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="in">
+    <div>
+      <h1 class="en">MOVE</h1>
+      <div class="sub">תנ"ך הסדרה: גיבורי־העל על הגג</div>
+      <p>סדרת סרטוני AI אנכיים. חבורת גיבורי־על עם כוחות מגוחכים לגמרי, שמצולמת כמו שובר קופות. כל מה שצריך כדי לייצר פרק חדש או להכניס דמות חדשה: הסגנון, מבנה הפרקים וכרטיס לכל דמות.</p>
+      <ul class="facts">
+        <li>9:16 אנכי</li><li>שקיעה על גג</li><li>3 גיבורים פעילים</li><li>2 מצטרפים בקרוב</li>
+      </ul>
+    </div>
+    <figure><img src="img/team.jpg" alt="Neon Mind, Sushi Shadow ו־Captain Macho עומדים על גג מעל עיר עתידנית בשקיעה"></figure>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="ניווט">
+  <a href="#look">הסגנון</a><a href="#formats">סוגי סרטונים</a><a href="#cast">הדמויות</a><a href="#colors">צבעי חתימה</a><a href="#new">דמות חדשה</a>
+</nav>
+
+<section id="look" class="band look"><div class="in">
+  <h2>הסגנון: אפי לגמרי, על משהו מגוחך לגמרי</h2>
+  <div class="grid">
+    <div class="tile"><b>פורמט</b><p>אנכי 9:16 לרילס ולסטורי. סרטון דמות 15–20 שניות, פרק קבוצתי כ־75 שניות.</p></div>
+    <div class="tile"><b>מראה</b><p>ריאליזם קולנועי. הדמויות האנושיות מבוססות על אנשים אמיתיים, פוטוריאליסטי ולא מצויר.</p></div>
+    <div class="tile"><b>תאורה</b><p>שעת זהב או שקיעה. שמיים כתומים-סגולים דרמטיים, הילות אור, חלקיקים וניצוצות.</p></div>
+    <div class="tile"><b>הבית</b><p>גג של גורד שחקים מעל עיר עתידנית, עם קו רקיע, רחפנים ואורות. שם החבורה נפגשת.</p></div>
+    <div class="tile"><b>כותרות</b><p>שם הדמות באנגלית, אותיות גדולות בצהוב-זהב עם קו מתאר כהה, בתחתית הפריים. אצל Neon Mind בתכלת.</p></div>
+    <div class="tile"><b>הומור</b><p>הפער הוא הבדיחה: מוזיקה וצילום של שובר קופות, על סושי, על "מאצ'ו" ועל חד־קרן מתנפח.</p></div>
+  </div>
+</div></section>
+
+<section id="formats" class="band"><div class="in">
+  <h2>שלושה סוגי סרטונים</h2>
+  <div class="fmt">
+    <article>
+      <h3>סרטון דמות</h3>
+      <div class="len">15–20 שניות · 6–10 שוטים</div>
+      <ol class="steps">
+        <li>שוט פתיחה: הדמות בפעולה שמגדירה אותה</li>
+        <li>מונטאז' מהיר, כל שוט במקום אחר או באתגר אחר</li>
+        <li>ההגזמה הולכת וגדלה (טנדר, פיצוץ, חלל)</li>
+        <li>סיום: פוזה מול המצלמה (אגודל, שרירים)</li>
+      </ol>
+    </article>
+    <article>
+      <h3 class="en">The Three Heroes</h3>
+      <div class="len">כ־75 שניות · פרק קבוצתי</div>
+      <ol class="steps">
+        <li>כותרת על רקע שמיים ופורטל</li>
+        <li>הצגה של כל דמות עם השם שלה</li>
+        <li>קרב, וכל אחד מפעיל את הכוח שלו</li>
+        <li>שילוב כוחות: פיצוץ, טורנדו וקרן אנרגיה</li>
+        <li>רגיעה: יושבים על הגג, אוכלים סושי וצוחקים</li>
+        <li>פוזה קבוצתית מול העיר, ושורת שמות בתחתית</li>
+      </ol>
+    </article>
+    <article>
+      <h3>פוסטר טיזר</h3>
+      <div class="len">תמונה אחת · הכרזה על מצטרפים</div>
+      <ol class="steps">
+        <li>הדמויות החדשות על הגג, בשקיעה</li>
+        <li>שמות בצהוב-זהב, ושם באנגלית מתחת</li>
+        <li>כותרת לבנה ותכלת בתחתית: "בקרוב הם מצטרפים לקבוצת גיבורי־העל"</li>
+      </ol>
+    </article>
+  </div>
+</div></section>
+
+<section id="cast" class="band cast"><div class="in">
+  <h2>הדמויות</h2>
+  <div class="chars" id="chars"></div>
+</div></section>
+
+<section id="colors" class="band"><div class="in">
+  <h2>צבעי חתימה: מה תפוס ומה פנוי</h2>
+  <div class="pal" id="pal"></div>
+</div></section>
+
+<section id="new" class="band new"><div class="in">
+  <h2>הוספת דמות חדשה</h2>
+  <ul>
+    <li><b>שם:</b> שתי מילים באנגלית שנשמעות כמו כינוי מקומיקס (תכונה + תפקיד), ושם בעברית לפוסטר.</li>
+    <li><b>מראה:</b> צבע חתימה פנוי, חליפה או בגד מזוהה, ואביזר אחד שאפשר לזהות מרחוק.</li>
+    <li><b>כוח:</b> מבוסס על תכונה אמיתית של האדם, מוגזם עד אבסורד. צריך שיהיה לו ביטוי ויזואלי בקרב.</li>
+    <li><b>תנועת חתימה:</b> פוזה אחת שחוזרת בסוף כל סרטון.</li>
+    <li><b>סרטון דמות:</b> מונטאז' במבנה הקבוע, עם פוזה בסוף.</li>
+    <li><b>שילוב בקבוצה:</b> רגע בקרב שבו הכוח שלו משלים כוח של דמות אחרת, וגם מקום בסצנת הסושי.</li>
+  </ul>
+</div></section>
+
+<footer>MOVE · עודכן 18.12.2026</footer>
+
+<script>
+{
+const chars=[
+ {en:"Sushi Shadow",he:"צל הסושי",img:"sushi",c:"#ff8a5c",
+  look:"יצור קטן וחמוד בגלימה שחורה עם ברדס, בלי פנים: רק חושך מתחת לברדס. ידיים עגולות ושמנמנות, כמו בובה בסגנון פיקסאר. סמל לבן קטן על החזה.",
+  power:"מהירות נינג'ה, כוכבי נינג'ה וטורנדו של צל שחור. הנשק: מקלות אכילה ענקיים.",
+  vibe:"שקט ואובססיבי לסושי. אוכל סושי בכל מקום בעולם: טוקיו, חוף, שלג, מדבר, מתחת למים, פריז ותחנת חלל.",
+  sig:"אגודל למעלה מול המצלמה."},
+ {en:"Captain Macho",he:"קפטן מאצ'ו",img:"macho",c:"#ff4b3a",
+  look:"קירח ושרירי, באמצע החיים. משקפי שמש כסופים, חולצת טי שחורה צמודה, ג'ינס כהה וגלימה אדומה.",
+  power:"כוח פיזי עצום. נחיתת גיבור שסודקת את הגג.",
+  vibe:"מאצ'ו בשיא הקלישאה, עם קריצה: מרים משקולות ומרים טנדר, מבקע עצים ביד, מנצח בהורדת ידיים, צולה סטייק, רוכב הארלי ומתקן מנוע. פיצוץ מאחוריו והוא לא מסתובב.",
+  sig:"מכווץ את שרירי הזרועות."},
+ {en:"Neon Mind",he:"מוח הניאון",img:"neon",c:"#5fd8ff",
+  look:"שיער כהה מתולתל וזקן מאפיר. חליפה כחולה כהה עם קווי ניאון תכלת וסמל זוהר על החזה, וגלימה שקופה הולוגרפית.",
+  power:"מסכים הולוגרפיים, שליטה ברחפנים, פורטל אנרגיה, מגן אנרגיה, קרן אנרגיה, ומרים מכונית באוויר.",
+  vibe:"הגאון הטכנולוגי של החבורה. רציני, ממוקד ואינטליגנטי.",
+  sig:"יד פתוחה קדימה מול מסך הולוגרפי."},
+ {en:"Energy & Frequencies",he:"איש האנרגיות והתדרים",img:"energy",c:"#b98bff",soon:1,
+  look:"גבר מלא עם זקן קצר ומשקפי שמש כחולות מראה. חליפה כחולה כהה עם פסי קשת בענן, גלימת קשת ונעלי ספורט.",
+  power:"עוד לא נקבע. כנראה אנרגיות, תדרים וריפוי. ויזואלית: מערבולות אור בצבעי הקשת ומים מתיזים.",
+  vibe:"חד־קרן מתנפח לידו, כבדיחה פנימית.",
+  sig:"ידיים על המותניים, חיוך רחב."},
+ {en:"The Negotiator",he:"המתווך",img:"negotiator",c:"#f2c14e",soon:1,
+  look:"שיער שחור מתולתל ומשקפי שמש. חליפה שחורה עם פסי זהב, גלימת זהב ומגפיים שחורים.",
+  power:"עוד לא נקבע. כנראה שכנוע, משא ומתן וסגירת עסקאות. ויזואלית: בועות דיבור זוהרות, מגילה ולחיצת ידיים זהובה.",
+  vibe:"רגוע ובטוח בעצמו, עוצר כל עימות במילה.",
+  sig:"יד מורמת: \"עצור, בוא נדבר\"."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById("chars").innerHTML=chars.map(c=>`
+ <article class="ch" style="--c:${c.c}">
+  <img src="img/${c.img}.jpg" alt="${esc(c.en)}" loading="lazy">
+  <div>
+   <h3 class="en">${esc(c.en)}${c.soon?'<span class="soon">בקרוב</span>':''}</h3>
+   <div class="he">${esc(c.he)}</div>
+   <dl>
+    <dt>מראה</dt><dd>${esc(c.look)}</dd>
+    <dt>כוח</dt><dd>${esc(c.power)}</dd>
+    <dt>אופי</dt><dd>${esc(c.vibe)}</dd>
+    <dt>תנועת חתימה</dt><dd>${esc(c.sig)}</dd>
+   </dl>
+  </div>
+ </article>`).join("");
+const pal=[["#1a1a1a","שחור","Sushi Shadow"],["#ff4b3a","אדום","Captain Macho"],["#5fd8ff","תכלת ניאון","Neon Mind"],["linear-gradient(90deg,#ff4b4b,#ffb23e,#ffe14b,#4be37a,#4bb8ff,#9b6bff)","קשת","איש האנרגיות והתדרים"],["#f2c14e","זהב","The Negotiator"]];
+document.getElementById("pal").innerHTML=pal.map(p=>`<div><span style="--c:${p[0]};${p[0]==="#1a1a1a"?"color:#fff;border:1px solid #555":""}">${p[1]}</span><b>${p[2]}</b></div>`).join("")+
+ `<div class="free"><span>פנוי</span><b>ירוק, כתום, ורוד, סגול, כסף ולבן: לדמות הבאה</b></div>`;
+}
+</script>
+</body>
+</html>
